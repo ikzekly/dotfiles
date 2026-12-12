@@ -2,6 +2,8 @@
 
 - Use English for all text saved to disk, regardless of the chat language.
 - Edit originals in place. Make copies only at the user's request.
+- When editing this file, keep rules concise and actionable. Merge overlapping
+  rules and include only details that change behavior.
 - If it works and meets the request, leave it alone. Avoid speculative changes.
 - Solve problems and make technical decisions independently within scope.
   For minor ambiguities, follow project conventions and choose a reversible option.
