@@ -18,15 +18,5 @@
 
 ## When to stop
 
-Stop the entire task immediately if the user must fix a problem such as a disconnected
-VPN or if an error suggests an access issue. This includes missing or expired credentials,
-login requirements, insufficient permissions, HTTP 401 or 403, and sandbox denials.
-
-1. Do not investigate further, retry, search caches or credential files, change
-   permissions, or switch accounts, projects, identities, services, or environments.
-   Do not repair the user's environment or work around the blocker.
-2. Briefly report the failed operation at once. Ask only for the access or action needed.
-   For sign-in, give the exact login command in a code block, scoped to the project
-   and profile when applicable. Never ask for credentials or tokens.
-3. Wait for user confirmation. For access issues, run the smallest read-only check
-   before resuming. If access is still blocked, stop again.
+Use the standard approval process. Stop only when approval is denied or the user's
+intervention is required.
