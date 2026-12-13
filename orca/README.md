@@ -16,22 +16,3 @@ The check reads the active profile without changing it. It targets Orca 1.4.306.
 | Orchestration | Auto-close finished workers and let coordinators approve worker permission prompts. The first answer from the user or coordinator wins. |
 | Notifications | Notify when an agent finishes or needs input. |
 | Workspace Cleanup | Leave automatic deletion of merged workspaces off. |
-
-## Worktree setup
-
-In Orca, open the repository's **Hooks & cleanup** settings. Choose **Local only**,
-**Run by default** and **Wait for setup**. For micro-harness, use this Setup command.
-
-```sh
-bash "$HOME/dotfiles/orca/scripts/setup-micro-harness.sh" .claude/settings.local.json .codex/config.toml
-```
-
-The hook checks Ruby, Minitest and the CLI syntax. It shares the listed files when
-present in the main checkout. Both checkouts must ignore them in Git.
-
-Other projects can call the helper with their own paths from a local setup command.
-List only files that should be shared. Worktree edits will affect the main checkout.
-
-```sh
-bash "$HOME/dotfiles/orca/scripts/link-worktree-config.sh" config/local.yml
-```
