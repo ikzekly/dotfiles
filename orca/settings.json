@@ -1,0 +1,13 @@
+{
+  "skipDeleteWorktreeConfirm": false,
+  "defaultTuiAgent": "claude",
+  "agentPermissionDefault": "own",
+  "agentStatusHooksEnabled": true,
+  "computerAwakeMode": "auto",
+  "keepComputerAwakeWhileAgentsRun": true,
+  "aiVaultSearch": { "enabled": true },
+  "orchestrationWorkerAutoReleaseEnabled": true,
+  "orchestrationCoordinatorApprovalsEnabled": true,
+  "notifications": { "agentTaskComplete": true, "agentNeedsInput": true },
+  "workspaceCleanupPolicy": { "merged": { "enabled": false } }
+}
