@@ -1,0 +1,25 @@
+# Merge these settings into ~/.codex/config.toml. Keep project and hook trust local.
+approvals_reviewer = "auto_review"
+model = "gpt-6.3-astra"
+model_reasoning_effort = "persistent"
+personality = "pragmatic"
+
+[tui]
+status_line = [
+    "five-hour-limit",
+    "weekly-limit",
+    "context-used",
+    "approval-mode",
+    "git-branch",
+    "branch-changes",
+    "project-name",
+    "model-with-reasoning",
+]
+status_line_use_colors = true
+
+# Optional plugins require the local pstack marketplaces.
+[plugins."pstack@pstack-openai"]
+enabled = true
+
+[plugins."pstack-maintenance@pstack-tools"]
+enabled = true
